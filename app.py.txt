@@ -1,0 +1,8 @@
+import streamlit as st
+
+st.title("⚖️ AI Public Defender")
+st.write("Hello! This is my legal aid app.")
+
+user_input = st.text_area("Describe your problem:")
+if st.button("Get Help"):
+    st.success("Working on it!")
